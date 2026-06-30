@@ -1,0 +1,192 @@
+{
+    "assessment_target": "mpsedc.mp.gov.in",
+    "scan_type": "ELITE ULTRA-COMPREHENSIVE DEEP VAPT",
+    "timestamp": "2026-05-12 17:49:40.310509",
+    "infrastructure_intel": {
+        "whois": {
+            "registrar": "National Informatics Centre",
+            "creation_date": "2005-06-24 20:08:53.490000+00:00",
+            "expiration_date": "2026-06-24 20:08:53.490000+00:00",
+            "name_servers": [
+                "ns7.nic.in",
+                "ns1.nic.in",
+                "ns10.nic.in",
+                "ns2.nic.in"
+            ],
+            "emails": "support@registry.gov.in",
+            "org": null,
+            "status": "ok https://icann.org/epp#ok"
+        },
+        "dns_records": {
+            "A": [
+                "103.86.26.200"
+            ],
+            "AAAA": [],
+            "MX": [
+                "50 mx3.mgovcloud.in.",
+                "20 mx2.mgovcloud.in.",
+                "10 mx.mgovcloud.in."
+            ],
+            "NS": [],
+            "TXT": [
+                "\"zoho-verification=zb02096386.zmverify.mgovcloud.in\"",
+                "\"_globalsign-domain-verification=rMDJyWlb-dgyw-rgcAg0j_yhl9GrGoFq89Ck_LvZy9\"",
+                "\"v=spf1 include:mgovcloud.in ~all\""
+            ],
+            "CNAME": [],
+            "SOA": [],
+            "SRV": []
+        },
+        "zone_transfer": {
+            "error": "The DNS response does not contain an answer to the question: mpsedc.mp.gov.in. IN NS"
+        },
+        "subdomains": [
+            {
+                "subdomain": "www.mpsedc.mp.gov.in",
+                "source": "crt.sh"
+            }
+        ],
+        "live_subdomains": [],
+        "wayback_urls": [
+            "http://www.mpsedc.mp.gov.in/",
+            "https://mpsedc.mp.gov.in/?ll=",
+            "https://mpsedc.mp.gov.in/adharsuppotdocstamplates/govtpremisesNOCformatehindi.pdf",
+            "https://mpsedc.mp.gov.in/adharsuppotdocstamplates/OnboardingSupervisorForm.pdf",
+            "https://mpsedc.mp.gov.in/adharsuppotdocstamplates/VerifierNOC.pdf",
+            "https://www.mpsedc.mp.gov.in/Admin/fileman/images/akun-vip-gacor/",
+            "https://www.mpsedc.mp.gov.in/Admin/fileman/images/imbaslot/",
+            "https://www.mpsedc.mp.gov.in/Admin/fileman/images/linkaja/",
+            "https://www.mpsedc.mp.gov.in/Admin/fileman/images/pgslot-gacor/",
+            "https://www.mpsedc.mp.gov.in/Admin/fileman/images/POS4D/",
+            "https://www.mpsedc.mp.gov.in/Admin/fileman/images/pragmatic-gacor/",
+            "https://www.mpsedc.mp.gov.in/Admin/fileman/images/RENTAL77/",
+            "https://www.mpsedc.mp.gov.in/Admin/fileman/images/slot-cimb/",
+            "https://www.mpsedc.mp.gov.in/Admin/fileman/images/slot-gacor2023/",
+            "https://www.mpsedc.mp.gov.in/Admin/fileman/images/slot-online/",
+            "https://www.mpsedc.mp.gov.in/Admin/fileman/images/slot-ovo/",
+            "https://www.mpsedc.mp.gov.in/Admin/fileman/images/slot-qris/",
+            "https://mpsedc.mp.gov.in/assets/images/preloader.gif",
+            "https://mpsedc.mp.gov.in/assets/index2.html",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_css/bootsnav.css",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_css/bootstrap.min.css",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_css/fancybox.min.css",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_css/flexslider.css",
+            "http://www.mpsedc.mp.gov.in/assets/mpsedc_css/modern-ticker.css",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_css/slick-theme.css",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_css/slick.css",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_css/style.css",
+            "http://www.mpsedc.mp.gov.in/assets/mpsedc_flaticon/flaticon.css",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_flaticon/Flaticon.eot",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_flaticon/Flaticon.svg",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_flaticon/Flaticon.ttf",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_flaticon/Flaticon.woff",
+            "https://www.mpsedc.mp.gov.in/assets/mpsedc_flaticon/Flaticon.woff2",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/flexslider-icon.eot",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/flexslider-icon.svg",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/flexslider-icon.ttf",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/flexslider-icon.woff",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/fontawesome-webfont.eot",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/fontawesome-webfont.eot?v=4.7.0",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/fontawesome-webfont.svg?v=4.7.0",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/fontawesome-webfont.ttf?v=4.7.0",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/fontawesome-webfont.woff2?v=4.7.0",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/fontawesome-webfont.woff?v=4.7.0",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/glyphicons-halflings-regular.eot",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/glyphicons-halflings-regular.svg",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/glyphicons-halflings-regular.ttf",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/glyphicons-halflings-regular.woff",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/glyphicons-halflings-regular.woff2",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/nc-demo_glyph.eot",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/nc-demo_glyph.svg",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/nc-demo_glyph.ttf",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/nc-demo_glyph.woff",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/nc-demo_glyph.woff2",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_fonts/style.css",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_images/about-us-bg.png",
+            "https://www.mpsedc.mp.gov.in/assets/mpsedc_images/bg-2.png",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_images/blinking_new.gif",
+            "https://www.mpsedc.mp.gov.in/assets/mpsedc_images/bullet-over.png",
+            "https://www.mpsedc.mp.gov.in/assets/mpsedc_images/bullet.png",
+            "http://www.mpsedc.mp.gov.in/assets/mpsedc_images/gray-shape-bg.jpg",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_images/news.jpg",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_images/noise.png",
+            "https://www.mpsedc.mp.gov.in/assets/mpsedc_images/pattern-1.png",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_images/pattern.png",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_images/title-line.png",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_images/wave.png",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_images/wave2.png",
+            "http://www.mpsedc.mp.gov.in/assets/mpsedc_js/bootstrap.min.js",
+            "http://www.mpsedc.mp.gov.in/assets/mpsedc_js/fancybox.min.js",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_js/flexslider.js",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_js/jquery.min.js",
+            "http://www.mpsedc.mp.gov.in/assets/mpsedc_js/jquery.modern-ticker.min.js",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_js/newsbox.js",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_js/script.js",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_js/slick.min.js",
+            "https://mpsedc.mp.gov.in/assets/mpsedc_js/tickerme.js",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/bootstrap/dist/css/bootstrap.min.css",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/bootstrap/dist/fonts/glyphicons-halflings-regular.eot",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/bootstrap/dist/fonts/glyphicons-halflings-regular.svg",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/bootstrap/dist/fonts/glyphicons-halflings-regular.ttf",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/bootstrap/dist/fonts/glyphicons-halflings-regular.woff",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/bootstrap/dist/fonts/glyphicons-halflings-regular.woff2",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/bootstrap/dist/js/bootstrap.min.js",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/datatables.net-bs/css/dataTables.bootstrap.min.css",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/datatables.net-bs/js/dataTables.bootstrap.min.js",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/datatables.net/js/jquery.dataTables.min.js",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/fastclick/lib/fastclick.js",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/font-awesome/css/font-awesome.min.css",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/font-awesome/fonts/fontawesome-webfont.eot",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/font-awesome/fonts/fontawesome-webfont.eot?v=4.7.0",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/font-awesome/fonts/fontawesome-webfont.svg?v=4.7.0",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/font-awesome/fonts/fontawesome-webfont.ttf?v=4.7.0",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/font-awesome/fonts/fontawesome-webfont.woff2?v=4.7.0",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/font-awesome/fonts/fontawesome-webfont.woff?v=4.7.0",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/Ionicons/css/ionicons.min.css",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/Ionicons/fonts/ionicons.eot?v=2.0.0",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/Ionicons/fonts/ionicons.svg?v=2.0.0",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/Ionicons/fonts/ionicons.ttf?v=2.0.0",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/Ionicons/fonts/ionicons.woff?v=2.0.0",
+            "https://mpsedc.mp.gov.in/assetsapp/bower_components/jquery-slimscroll/jquery.slimscroll.min.js"
+        ]
+    },
+    "application_layer": {
+        "waf_status": "Host unresponsive on HTTPS",
+        "security_headers": {},
+        "ssl_tls_data": {
+            "error": "[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1028)"
+        },
+        "exposed_endpoints": []
+    },
+    "network_layer": {
+        "tcp_hosts": [
+            {
+                "ip": "103.86.26.200",
+                "state": "up",
+                "ports": [
+                    {
+                        "port": 113,
+                        "protocol": "tcp",
+                        "state": "closed",
+                        "service": "ident",
+                        "version": "",
+                        "cpe": "",
+                        "cve_data": "None"
+                    },
+                    {
+                        "port": 443,
+                        "protocol": "tcp",
+                        "state": "open",
+                        "service": "https",
+                        "version": "",
+                        "cpe": "",
+                        "cve_data": "None"
+                    }
+                ],
+                "os": "Unknown"
+            }
+        ],
+        "udp_open_ports": []
+    },
+    "expanded_osint": {}
+}
